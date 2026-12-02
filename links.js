@@ -391,8 +391,8 @@ const LINKS = [
       },
       {
         name: "NFPA Physicals",
-        desc: "Vasana — annual physical portal",
-        url: "https://platform.vasana.ai/login"
+        desc: "Sequoia — annual physical portal",
+        url: "https://sequoiami.com/portal/"
       }
     ]
   },
